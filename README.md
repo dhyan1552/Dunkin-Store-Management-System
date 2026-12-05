@@ -1,10 +1,8 @@
 # Dunkin' Store Management System
 
-http://localhost:8502/
-
 ## Project Overview
 
-The Dunkin' Store Management System is a database-driven web application developed for INFS 3770 – Database Application Implementation at the University of Toledo by Dhyan Patel.
+The Dunkin' Store Management System is a database-driven web application developed for INFS 3770 – Database Application Implementation at the University of Toledo by Group 4.
 
 The system is designed to support store operations, customer management, inventory monitoring, sales analysis, employee information, supplier records, and business intelligence reporting.
 
@@ -56,6 +54,8 @@ This application was developed for academic purposes using synthetic business da
 
 ## Developed By
 
-Dhyan Patel
+Group 4
+
+INFS 3770 – Database Application Implementation
 
 University of Toledo

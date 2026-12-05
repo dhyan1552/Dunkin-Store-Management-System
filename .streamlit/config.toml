@@ -1,10 +1,8 @@
+
 [theme]
 base = "dark"
 primaryColor = "#DA1884"
-backgroundColor = "#101014"
-secondaryBackgroundColor = "#1E1E26"
-textColor = "#FAFAFA"
+backgroundColor = "#111116"
+secondaryBackgroundColor = "#202027"
+textColor = "#FFFFFF"
 font = "sans serif"
-
-[server]
-port = 8502
